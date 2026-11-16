@@ -226,10 +226,3 @@ sempre al bootloader e puoi riscrivere il firmware.
 > e la **dimensione**: un firmware di C2 o BH senza marcatore, rinominato con "C1", entra nello spazio della C1. Con
 > quei file tieni la sigla giusta nel nome.
 
----
-
-## Dal PC, se preferisci
-
-Puoi scrivere le schede anche dal PC con **dfu-util** e i file `.bin` delle Releases:
-[guida 3.5](../guida/03-firmware-schede.md#35-flash-dal-pc-con-dfu-util). Come mettere una scheda in DFU:
-[guida 3.3](../guida/03-firmware-schede.md#33-mettere-una-scheda-in-dfu).

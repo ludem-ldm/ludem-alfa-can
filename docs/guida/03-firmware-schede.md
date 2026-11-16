@@ -3,11 +3,9 @@
 **Cosa serve per questo capitolo**
 
 - I firmware già pronti della pagina **Releases** (punto 3.2).
-- Per il flash, uno dei due:
-  - il telefono con l'app **Ludem Alfa Can** e un cavo **USB OTG**. Installa prima l'app (APK della pagina
-    Releases, capitolo [5.2](05-app.md#52-installare-sul-telefono-solo-telefono)): **Auto → Officina → Firmware schede** funziona anche senza Ludem Link e senza PIN; oppure
-  - un PC con **dfu-util** e un cavo USB. Su Windows la scheda in DFU richiede il driver **WinUSB** (si installa con
-    Zadig).
+- Per il flash: il telefono con l'app **Ludem Alfa Can** e un cavo **USB OTG**. Installa prima l'app (APK della
+  pagina Releases, capitolo [5.2](05-app.md#52-installare-sul-telefono-solo-telefono)): **Auto → Officina → Firmware
+  schede** funziona anche senza Ludem Link e senza PIN.
 - Le tre FYSETC UCAN V1.0.
 
 ---
@@ -54,10 +52,9 @@ Nella pagina **Releases** del repository ci sono i firmware delle tre schede, gi
 
 | File | Scheda | Come si carica |
 |---|---|---|
-| `ludem-alfa-can-C1-<versione>.elf` | C1 | dal telefono (punto 3.4, consigliato) |
+| `ludem-alfa-can-C1-<versione>.elf` | C1 | dal telefono (punto 3.4) |
 | `ludem-alfa-can-C2-<versione>.elf` | C2 | dal telefono |
 | `ludem-alfa-can-BH-<versione>.elf` | BH | dal telefono |
-| `ludem-alfa-can-C1/C2/BH-<versione>.bin` | la scheda del nome | dal PC con dfu-util (punto 3.5) |
 
 `<versione>` è la versione del rilascio, per esempio `ludem-alfa-can-C1-0.4.2.elf`.
 
@@ -73,20 +70,19 @@ con l'ESP32).
 
 1. Stacca la spina USB-C della scheda dal cavo a Y (la scheda resta senza alimentazione).
 2. Tieni premuto il tasto **BOOT** della scheda.
-3. Collega la scheda al telefono (cavo OTG) o al PC (cavo USB) sulla sua USB-C.
+3. Collega la scheda al telefono (cavo OTG) sulla sua USB-C.
 4. Rilascia BOOT.
 
 La morsettiera CAN e i fili sui fori P2 possono restare collegati. Se vuoi programmare le schede al banco prima del
-montaggio (consigliato), basta la scheda nuda col cavo USB.
+montaggio (consigliato), basta la scheda nuda col cavo OTG.
 
-Su Linux puoi controllare che la scheda sia in DFU con `lsusb`: deve comparire il dispositivo `0483:df11`
-(STMicroelectronics, bootloader DFU).
+Poi continua con i passi del punto 3.4.
 
 > **DA COMPLETARE:** foto della UCAN V1.0 con il tasto BOOT indicato.
 
 ---
 
-## 3.4 Flash dal telefono (consigliato)
+## 3.4 Flash dal telefono
 
 L'app **Ludem Alfa Can** accetta direttamente il file `.elf`. Vengono cancellate solo le pagine del firmware:
 **impostazioni e statistiche restano**.
@@ -116,25 +112,6 @@ Se la scrittura non riesce, la scheda resta nel bootloader: ricollegala in DFU e
 
 > **Attenzione (C1):** finché la C1 è staccata, il Ludem Link non riceve dati. Dopo il flash, con la scheda rimontata,
 > controlla che l'app si ricolleghi e che **l'auto acceleri** (vedi capitolo 6).
-
----
-
-## 3.5 Flash dal PC con dfu-util
-
-Metti la scheda in DFU (punto 3.3), collegata al PC.
-
-```bash
-dfu-util -d 0483:df11 -a 0 -s 0x08000000:leave -D ludem-alfa-can-C1-<versione>.bin
-```
-
-Usa il file della scheda che stai programmando (C1, C2 o BH). Su Linux può servire `sudo`; su Windows serve il
-driver WinUSB (Zadig).
-
-Dopo il flash stacca la scheda dal PC e rimetti la sua spina USB-C nel cavo a Y.
-
-Impostazioni e statistiche della C1 restano: stanno in fondo alla flash, da `0x0801E000`, e dfu-util cancella solo le
-pagine che scrive. Il `.bin` della C1 è lungo circa 64 KB e finisce poco dopo `0x08010000`, molto prima. **Non** usare
-l'opzione `:mass-erase`, che cancella tutto.
 
 ---
 

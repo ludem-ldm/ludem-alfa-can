@@ -129,8 +129,7 @@ The [**Releases**](https://github.com/ludem-ldm/ludem-alfa-can/releases/latest) 
 | File | What it is | How to install it |
 |---|---|---|
 | `ludem-alfa-can-<version>.apk` | the app for phone and Android Auto | [guide 5.4](docs/guida/05-app.md#54-android-auto-far-comparire-lapp-in-auto) (in Italian): from the PC with adb, so it also shows up in the car |
-| `ludem-alfa-can-C1/C2/BH-<version>.elf` | firmware for the three boards | [guide 3.4](docs/guida/03-firmware-schede.md#34-flash-dal-telefono-consigliato): from the app, with an OTG cable |
-| `ludem-alfa-can-C1/C2/BH-<version>.bin` | the same, for dfu-util | [guide 3.5](docs/guida/03-firmware-schede.md#35-flash-dal-pc-con-dfu-util) |
+| `ludem-alfa-can-C1/C2/BH-<version>.elf` | firmware for the three boards | [guide 3.4](docs/guida/03-firmware-schede.md#34-flash-dal-telefono): from the app, with an OTG cable |
 | `ludem-link-<version>-completo.bin` / `-app.bin` | Ludem Link (ESP32) firmware: first installation / updates | [guide 4.3](docs/guida/04-ludem-link.md#43-caricare-il-firmware) |
 
 `sideload_aa.sh` installs the APK from a PC (Linux and macOS) so that it shows up in Android Auto
