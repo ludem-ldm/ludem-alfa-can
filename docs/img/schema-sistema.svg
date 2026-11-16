@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="850" viewBox="0 0 1500 850" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#212529">
+  <title>Ludem Alfa Can: schema a blocchi del sistema</title>
+  <rect x="0" y="0" width="1500" height="850" fill="#ffffff"/>
+
+  <!-- Titolo -->
+  <text x="30" y="45" font-size="24" font-weight="bold">Ludem Alfa Can: schema a blocchi</text>
+  <text x="30" y="72" font-size="14" fill="#495057">Montaggio con 3 FYSETC UCAN V1.0 + ESP32 (NodeMCU ESP-32S) + modulo CAN SN65HVD230, tutto dalla presa OBD</text>
+
+  <!-- ===== Presa OBD ===== -->
+  <rect x="30" y="150" width="200" height="590" rx="10" fill="#f1f3f5" stroke="#343a40" stroke-width="2"/>
+  <text x="130" y="178" text-anchor="middle" font-size="16" font-weight="bold">Presa OBD</text>
+  <text x="130" y="196" text-anchor="middle" font-size="12" fill="#495057">dell'auto</text>
+  <text x="45" y="219">16 · +12 V perm.</text>
+  <text x="45" y="259">4 / 5 · massa</text>
+  <text x="45" y="404">6 / 14 · bus C1</text>
+  <text x="45" y="544">12 / 13 · bus C2</text>
+  <text x="45" y="684">3 / 11 · bus BH</text>
+
+  <!-- ===== Step-down ===== -->
+  <rect x="300" y="185" width="210" height="100" rx="8" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+  <text x="405" y="225" text-anchor="middle" font-weight="bold">Step-down</text>
+  <text x="405" y="245" text-anchor="middle">12 V → 5 V</text>
+  <text x="405" y="265" text-anchor="middle" font-size="11" fill="#495057">(senza display)</text>
+
+  <!-- OBD → step-down -->
+  <line x1="230" y1="215" x2="300" y2="215" stroke="#d62828" stroke-width="3"/>
+  <line x1="230" y1="255" x2="300" y2="255" stroke="#212529" stroke-width="3"/>
+
+  <!-- step-down → ESP32 (VIN) -->
+  <polyline points="510,205 1170,205 1170,380" fill="none" stroke="#d62828" stroke-width="3"/>
+  <text x="1178" y="300" font-size="12" fill="#c92a2a">5 V → VIN</text>
+
+  <!-- step-down → cavo a Y USB-C -->
+  <polyline points="510,265 560,265 560,710" fill="none" stroke="#d62828" stroke-width="3"/>
+  <line x1="560" y1="430" x2="600" y2="430" stroke="#d62828" stroke-width="3"/>
+  <line x1="560" y1="570" x2="600" y2="570" stroke="#d62828" stroke-width="3"/>
+  <line x1="560" y1="710" x2="600" y2="710" stroke="#d62828" stroke-width="3"/>
+  <text x="520" y="300" font-size="11" fill="#c92a2a" text-anchor="end">cavo a Y</text>
+  <text x="520" y="314" font-size="11" fill="#c92a2a" text-anchor="end">3 × USB-C</text>
+
+  <!-- ===== Bus CAN (con salto sopra il 5 V) ===== -->
+  <path d="M230 400 H553 a7 7 0 0 1 14 0 H600" fill="none" stroke="#e8590c" stroke-width="3"/>
+  <path d="M230 540 H553 a7 7 0 0 1 14 0 H600" fill="none" stroke="#e8590c" stroke-width="3"/>
+  <path d="M230 680 H553 a7 7 0 0 1 14 0 H600" fill="none" stroke="#e8590c" stroke-width="3"/>
+  <text x="250" y="391" font-size="12">CAN-H / CAN-L · 500 kbit/s</text>
+  <text x="250" y="531" font-size="12">CAN-H / CAN-L · 500 kbit/s</text>
+  <text x="250" y="671" font-size="12">CAN-H / CAN-L · 125 kbit/s</text>
+
+  <!-- derivazione bus C1 verso il SN65HVD230 -->
+  <circle cx="585" cy="400" r="5" fill="#e8590c"/>
+  <polyline points="585,400 585,275 930,275" fill="none" stroke="#e8590c" stroke-width="3"/>
+  <text x="600" y="266" font-size="12">bus C1 anche al SN65HVD230 (in parallelo)</text>
+
+  <!-- ===== Schede ===== -->
+  <rect x="600" y="350" width="230" height="100" rx="8" fill="#e7f5ff" stroke="#1864ab" stroke-width="2"/>
+  <text x="715" y="385" text-anchor="middle" font-size="15" font-weight="bold">C1</text>
+  <text x="715" y="405" text-anchor="middle" font-size="12">FYSETC UCAN V1.0</text>
+  <text x="715" y="423" text-anchor="middle" font-size="12" fill="#495057">linea motore · master</text>
+
+  <rect x="600" y="490" width="230" height="100" rx="8" fill="#e7f5ff" stroke="#1864ab" stroke-width="2"/>
+  <text x="715" y="525" text-anchor="middle" font-size="15" font-weight="bold">C2</text>
+  <text x="715" y="545" text-anchor="middle" font-size="12">FYSETC UCAN V1.0</text>
+  <text x="715" y="563" text-anchor="middle" font-size="12" fill="#495057">ESC/TC, Dyno</text>
+
+  <rect x="600" y="630" width="230" height="100" rx="8" fill="#e7f5ff" stroke="#1864ab" stroke-width="2"/>
+  <text x="715" y="665" text-anchor="middle" font-size="15" font-weight="bold">BH</text>
+  <text x="715" y="685" text-anchor="middle" font-size="12">FYSETC UCAN V1.0</text>
+  <text x="715" y="703" text-anchor="middle" font-size="12" fill="#495057">quadro, specchietti</text>
+
+  <!-- seriale tra le schede (PA14, foro CK) -->
+  <line x1="790" y1="450" x2="790" y2="490" stroke="#1c7ed6" stroke-width="3"/>
+  <line x1="790" y1="590" x2="790" y2="630" stroke="#1c7ed6" stroke-width="3"/>
+  <circle cx="790" cy="450" r="4" fill="#1c7ed6"/>
+  <circle cx="790" cy="490" r="4" fill="#1c7ed6"/>
+  <circle cx="790" cy="590" r="4" fill="#1c7ed6"/>
+  <circle cx="790" cy="630" r="4" fill="#1c7ed6"/>
+  <text x="800" y="475" font-size="12" fill="#1864ab">seriale PA14 (CK)</text>
+  <text x="800" y="615" font-size="12" fill="#1864ab">38400 baud, un filo</text>
+
+  <!-- ===== C1 ↔ ESP32 ===== -->
+  <line x1="830" y1="400" x2="930" y2="400" stroke="#7048e8" stroke-width="3"/>
+  <text x="880" y="391" text-anchor="middle" font-size="12" fill="#5f3dc4">PA13 (DO)</text>
+  <text x="880" y="418" text-anchor="middle" font-size="12" fill="#5f3dc4">38400 baud</text>
+
+  <!-- ===== SN65HVD230 ===== -->
+  <rect x="930" y="230" width="200" height="90" rx="8" fill="#fff4e6" stroke="#d9480f" stroke-width="2"/>
+  <text x="1030" y="256" text-anchor="middle" font-weight="bold" font-size="13">Modulo CAN SN65HVD230</text>
+  <text x="1030" y="276" text-anchor="middle" font-size="12">3,3 V · solo ascolto</text>
+  <text x="1030" y="296" text-anchor="middle" font-size="12" fill="#c92a2a">120 Ω tolta</text>
+
+  <line x1="990" y1="320" x2="990" y2="380" stroke="#e8590c" stroke-width="2.5"/>
+  <line x1="1060" y1="320" x2="1060" y2="380" stroke="#e8590c" stroke-width="2.5"/>
+  <text x="996" y="355" font-size="11">GPIO16</text>
+  <text x="1066" y="355" font-size="11">GPIO17</text>
+
+  <!-- ===== ESP32 ===== -->
+  <rect x="930" y="380" width="270" height="190" rx="10" fill="#f3f0ff" stroke="#5f3dc4" stroke-width="2"/>
+  <text x="1065" y="413" text-anchor="middle" font-size="16" font-weight="bold">Ludem Link</text>
+  <text x="1065" y="434" text-anchor="middle" font-size="12">ESP32 · NodeMCU ESP-32S</text>
+  <text x="1065" y="466" text-anchor="middle" font-size="12">GPIO4 + GPIO5 ← C1 (PA13)</text>
+  <text x="1065" y="488" text-anchor="middle" font-size="12">GPIO16 / GPIO17 ↔ SN65HVD230</text>
+  <text x="1065" y="510" text-anchor="middle" font-size="12">VIN ← 5 V dallo step-down</text>
+  <text x="1065" y="540" text-anchor="middle" font-size="12" fill="#495057">Bluetooth LE: 3 collegamenti</text>
+
+  <!-- ===== Bluetooth ===== -->
+  <rect x="1290" y="230" width="190" height="90" rx="10" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+  <text x="1385" y="262" text-anchor="middle" font-weight="bold">App Ludem Alfa Can</text>
+  <text x="1385" y="282" text-anchor="middle" font-size="12">telefono</text>
+  <text x="1385" y="300" text-anchor="middle" font-size="12">+ Android Auto</text>
+
+  <rect x="1290" y="435" width="190" height="80" rx="10" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+  <text x="1385" y="468" text-anchor="middle" font-weight="bold">Luci ZNOOZ Symphony</text>
+  <text x="1385" y="490" text-anchor="middle" font-size="12" fill="#495057">facoltative</text>
+
+  <rect x="1290" y="600" width="190" height="80" rx="10" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+  <text x="1385" y="633" text-anchor="middle" font-weight="bold">Modulo pedale</text>
+  <text x="1385" y="655" text-anchor="middle" font-size="12" fill="#495057">Pedal Sprint UV · facolt.</text>
+
+  <line x1="1200" y1="410" x2="1290" y2="290" stroke="#2b8a3e" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <line x1="1200" y1="475" x2="1290" y2="475" stroke="#2b8a3e" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <line x1="1200" y1="540" x2="1290" y2="630" stroke="#2b8a3e" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="1262" y="372" font-size="12" fill="#2b8a3e">BLE + PIN</text>
+  <text x="1245" y="466" text-anchor="middle" font-size="12" fill="#2b8a3e">BLE</text>
+  <text x="1232" y="600" text-anchor="middle" font-size="12" fill="#2b8a3e">BLE</text>
+
+  <!-- ===== Legenda ===== -->
+  <rect x="30" y="765" width="1450" height="65" rx="8" fill="#f8f9fa" stroke="#ced4da"/>
+  <line x1="50" y1="790" x2="90" y2="790" stroke="#d62828" stroke-width="3"/>
+  <text x="98" y="794" font-size="12">alimentazione</text>
+  <line x1="210" y1="790" x2="250" y2="790" stroke="#212529" stroke-width="3"/>
+  <text x="258" y="794" font-size="12">massa</text>
+  <line x1="330" y1="790" x2="370" y2="790" stroke="#e8590c" stroke-width="3"/>
+  <text x="378" y="794" font-size="12">bus CAN (coppia H/L)</text>
+  <line x1="545" y1="790" x2="585" y2="790" stroke="#1c7ed6" stroke-width="3"/>
+  <text x="593" y="794" font-size="12">seriale tra le schede</text>
+  <line x1="760" y1="790" x2="800" y2="790" stroke="#7048e8" stroke-width="3"/>
+  <text x="808" y="794" font-size="12">seriale C1 ↔ Ludem Link</text>
+  <line x1="995" y1="790" x2="1035" y2="790" stroke="#2b8a3e" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="1043" y="794" font-size="12">Bluetooth LE (senza fili)</text>
+  <text x="50" y="818" font-size="12" fill="#495057">Massa comune: OBD 4/5 → step-down → cavo a Y → schede, più un filo dedicato tra C1 ed ESP32. Pin e fili esatti: schema dei collegamenti.</text>
+</svg>

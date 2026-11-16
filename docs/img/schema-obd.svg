@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1290" height="440" viewBox="0 0 1290 440" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#212529">
+  <title>Presa OBD della Giulia: pin usati</title>
+  <rect x="0" y="0" width="1290" height="440" fill="#ffffff"/>
+  <text x="30" y="40" font-size="22" font-weight="bold">Presa OBD della Giulia: pin usati</text>
+  <polygon points="90,85 710,85 670,300 130,300" fill="#e9ecef" stroke="#343a40" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="350" y="72" width="100" height="14" fill="#343a40"/>
+  <rect x="128" y="118" width="44" height="44" rx="4" fill="#ffffff" stroke="#343a40" stroke-width="2"/>
+  <text x="150" y="146" text-anchor="middle" font-size="17" font-weight="bold" fill="#212529">1</text>
+  <rect x="198" y="118" width="44" height="44" rx="4" fill="#ffffff" stroke="#343a40" stroke-width="2"/>
+  <text x="220" y="146" text-anchor="middle" font-size="17" font-weight="bold" fill="#212529">2</text>
+  <rect x="268" y="118" width="44" height="44" rx="4" fill="#2f9e44" stroke="#343a40" stroke-width="2"/>
+  <text x="290" y="146" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">3</text>
+  <rect x="338" y="118" width="44" height="44" rx="4" fill="#343a40" stroke="#343a40" stroke-width="2"/>
+  <text x="360" y="146" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">4</text>
+  <rect x="408" y="118" width="44" height="44" rx="4" fill="#343a40" stroke="#343a40" stroke-width="2"/>
+  <text x="430" y="146" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">5</text>
+  <rect x="478" y="118" width="44" height="44" rx="4" fill="#f59f00" stroke="#343a40" stroke-width="2"/>
+  <text x="500" y="146" text-anchor="middle" font-size="17" font-weight="bold" fill="#212529">6</text>
+  <rect x="548" y="118" width="44" height="44" rx="4" fill="#ffffff" stroke="#343a40" stroke-width="2"/>
+  <text x="570" y="146" text-anchor="middle" font-size="17" font-weight="bold" fill="#212529">7</text>
+  <rect x="618" y="118" width="44" height="44" rx="4" fill="#ffffff" stroke="#343a40" stroke-width="2"/>
+  <text x="640" y="146" text-anchor="middle" font-size="17" font-weight="bold" fill="#212529">8</text>
+  <rect x="128" y="218" width="44" height="44" rx="4" fill="#ffffff" stroke="#343a40" stroke-width="2"/>
+  <text x="150" y="246" text-anchor="middle" font-size="17" font-weight="bold" fill="#212529">9</text>
+  <rect x="198" y="218" width="44" height="44" rx="4" fill="#ffffff" stroke="#343a40" stroke-width="2"/>
+  <text x="220" y="246" text-anchor="middle" font-size="17" font-weight="bold" fill="#212529">10</text>
+  <rect x="268" y="218" width="44" height="44" rx="4" fill="#2f9e44" stroke="#343a40" stroke-width="2"/>
+  <text x="290" y="246" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">11</text>
+  <rect x="338" y="218" width="44" height="44" rx="4" fill="#1c7ed6" stroke="#343a40" stroke-width="2"/>
+  <text x="360" y="246" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">12</text>
+  <rect x="408" y="218" width="44" height="44" rx="4" fill="#1c7ed6" stroke="#343a40" stroke-width="2"/>
+  <text x="430" y="246" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">13</text>
+  <rect x="478" y="218" width="44" height="44" rx="4" fill="#f59f00" stroke="#343a40" stroke-width="2"/>
+  <text x="500" y="246" text-anchor="middle" font-size="17" font-weight="bold" fill="#212529">14</text>
+  <rect x="548" y="218" width="44" height="44" rx="4" fill="#ffffff" stroke="#343a40" stroke-width="2"/>
+  <text x="570" y="246" text-anchor="middle" font-size="17" font-weight="bold" fill="#212529">15</text>
+  <rect x="618" y="218" width="44" height="44" rx="4" fill="#d62828" stroke="#343a40" stroke-width="2"/>
+  <text x="640" y="246" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">16</text>
+  <text x="400" y="335" text-anchor="middle" font-size="13">Vista frontale della presa dell'auto (dal lato in cui si infila la spina): fila larga 1-8, fila stretta 9-16.</text>
+  <text x="400" y="355" text-anchor="middle" font-size="13">Sulla spina vista dal lato dei pin la disposizione è a specchio: fidati dei numeri stampati.</text>
+  <text x="400" y="375" text-anchor="middle" font-size="12" fill="#495057">Pin bianchi: non usati dal sistema.</text>
+  <text x="790" y="88" font-size="13" font-weight="bold">Pin</text><text x="840" y="88" font-size="13" font-weight="bold">Segnale</text><text x="985" y="88" font-size="13" font-weight="bold">Collegato a</text>
+  <line x1="780" y1="96" x2="1270" y2="96" stroke="#adb5bd"/>
+  <rect x="780" y="105" width="14" height="14" rx="2" fill="#d62828"/><text x="802" y="117" font-weight="bold">16</text><text x="840" y="117">+12 V permanente</text><text x="985" y="117" fill="#495057">alimentazione (step-down)</text>
+  <rect x="780" y="135" width="14" height="14" rx="2" fill="#343a40"/><text x="802" y="147" font-weight="bold">4</text><text x="840" y="147">massa telaio</text><text x="985" y="147" fill="#495057">massa</text>
+  <rect x="780" y="165" width="14" height="14" rx="2" fill="#343a40"/><text x="802" y="177" font-weight="bold">5</text><text x="840" y="177">massa segnale</text><text x="985" y="177" fill="#495057">massa</text>
+  <rect x="780" y="195" width="14" height="14" rx="2" fill="#f59f00"/><text x="802" y="207" font-weight="bold">6</text><text x="840" y="207">CAN-C1 High</text><text x="985" y="207" fill="#495057">C1 + modulo SN65HVD230 · 500 kbit/s</text>
+  <rect x="780" y="225" width="14" height="14" rx="2" fill="#f59f00"/><text x="802" y="237" font-weight="bold">14</text><text x="840" y="237">CAN-C1 Low</text><text x="985" y="237" fill="#495057">C1 + modulo SN65HVD230 · 500 kbit/s</text>
+  <rect x="780" y="255" width="14" height="14" rx="2" fill="#1c7ed6"/><text x="802" y="267" font-weight="bold">12</text><text x="840" y="267">CAN-C2 High</text><text x="985" y="267" fill="#495057">C2 · 500 kbit/s</text>
+  <rect x="780" y="285" width="14" height="14" rx="2" fill="#1c7ed6"/><text x="802" y="297" font-weight="bold">13</text><text x="840" y="297">CAN-C2 Low</text><text x="985" y="297" fill="#495057">C2 · 500 kbit/s</text>
+  <rect x="780" y="315" width="14" height="14" rx="2" fill="#2f9e44"/><text x="802" y="327" font-weight="bold">3</text><text x="840" y="327">CAN-BH High</text><text x="985" y="327" fill="#495057">BH · 125 kbit/s</text>
+  <rect x="780" y="345" width="14" height="14" rx="2" fill="#2f9e44"/><text x="802" y="357" font-weight="bold">11</text><text x="840" y="357">CAN-BH Low</text><text x="985" y="357" fill="#495057">BH · 125 kbit/s</text>
+  <text x="780" y="395" font-size="12" fill="#495057">Ogni bus è una coppia High/Low: H sul morsetto CAN_H,</text>
+  <text x="780" y="413" font-size="12" fill="#495057">L sul morsetto CAN_L della scheda.</text>
+</svg>
